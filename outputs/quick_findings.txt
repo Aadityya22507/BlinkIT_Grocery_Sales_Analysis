@@ -1,0 +1,17 @@
+BLINKIT GROCERY SALES ANALYSIS - QUICK FINDINGS
+
+Dataset rows: 8,523
+Dataset columns: 12
+Total sales: 1,201,681.49
+Average sales per record: 140.99
+Average rating: 3.97
+Unique item identifiers: 1559
+Outlets: 10
+Missing Item Weight values before cleaning: 1463
+Duplicate rows before cleaning: 0
+
+Highest total sales by item type: Fruits and Vegetables (178,124.08)
+Highest total sales by outlet type: Supermarket Type1 (787,549.89)
+Highest total sales by outlet location: Tier 3 (472,133.03)
+
+Note: These are descriptive findings from the supplied dataset. They do not establish cause and effect.
